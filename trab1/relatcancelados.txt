@@ -1,0 +1,24 @@
+000009
+Reunião de Departamento
+5
+000013
+
+000001
+Aula de Processamento de Dados I
+2
+000013
+
+000002
+Aula de Processamento de Dados I
+2
+000010
+
+000010
+Workshop de Metodologias em Engenharia Web
+3
+000007
+
+000011
+Simpósio Brasileiro de Linguagens de Programaçã
+0
+000003

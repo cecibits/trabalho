@@ -1,0 +1,64 @@
+000001: Aula de Processamento
+Início: 05/04/2009 07:00
+Fim: 05/04/2009 09:00
+Prioridade: -702460032
+
+000002: Aula de Processamento
+Início: 07/04/2009 07:00
+Fim: 07/04/2009 09:00
+Prioridade: -702460032
+
+000003: Aula de Processamento
+Início: 03/04/2009 14:00
+Fim: 03/04/2009 16:00
+Prioridade: -702460032
+
+000004: Aula de Linguagens
+Início: 04/04/2009 11:00
+Fim: 04/04/2009 13:00
+Prioridade: -702460032
+
+000005: Aula de Processamento
+Início: 05/04/2009 13:00
+Fim: 05/04/2009 15:00
+Prioridade: -702460032
+
+000006: Aula de Engenharia
+Início: 06/04/2009 15:00
+Fim: 06/04/2009 18:00
+Prioridade: -702460032
+
+000007: Aula de Linguagens
+Início: 07/04/2009 10:00
+Fim: 07/04/2009 13:00
+Prioridade: -702460032
+
+000008: Orientação de Igor,
+Início: 06/04/2009 18:00
+Fim: 06/04/2009 20:00
+Prioridade: 0
+
+000009: Reunião de Departamento
+Início: 05/04/2009 08:00
+Fim: 05/04/2009 08:30
+Prioridade: 5
+
+000010: Workshop de Metodologias em Engenharia Web
+Início: 07/04/2009 08:00
+Fim: 08/04/2009 08:00
+Prioridade: 3
+
+000011: Simpósio Brasileiro de Linguagens de Programaçã
+Início: 01/04/2009 00:00
+Fim: 04/04/2009 00:00
+Prioridade: 0
+
+000012: Almoço de negócios
+Início: 07/04/2009 12:00
+Fim: 07/04/2009 13:00
+Prioridade: 2
+
+000013: Consulta ao Médico
+Início: 05/04/2009 08:00
+Fim: 05/04/2009 09:00
+Prioridade: 15

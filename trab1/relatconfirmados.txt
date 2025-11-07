@@ -1,0 +1,27 @@
+03/04/2009 14:00
+000003
+Aula de Processamento de Dados II
+
+04/04/2009 11:00
+000004
+Aula de Linguagens de Programação I
+
+05/04/2009 08:00
+000013
+Consulta ao Médico
+
+05/04/2009 13:00
+000005
+Aula de Processamento de Dados II
+
+06/04/2009 15:00
+000006
+Aula de Engenharia Web
+
+06/04/2009 18:00
+000008
+Orientação de Igor, Murilo e Querino
+
+07/04/2009 10:00
+000007
+Aula de Linguagens de Programação I
